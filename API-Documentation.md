@@ -48,11 +48,7 @@ Prerequisites
 
 ## Swagger
 * When you launch swagger (http://[MachineName]:4443/swagger/ui/index#/) on a working system you will see all V1 and V2 API calls. We focus on EnterpriseAPI features below.
- 
-
-
-
-
+[[https://github.com/AccessDataOps/EnterpriseAPI/blob/master/Images/EnterpriseApi_Swagger.png]]
 
 Clicking on one of the calls will reveal the options and examples for that call. I clicked CreateCase below and you will see all the options available for the createcase call. Not all are required for the case to be created.
 [[https://github.com/AccessDataOps/EnterpriseAPI/blob/master/Images/CreateCase_Swagger.png]]
@@ -82,10 +78,12 @@ Visit our EnterpriseAPI git repository for the latest Python code: https://githu
 
 ## Creating an API Key in Enterprise 7.1
 
-* Users with the API license added to their license will have the ability to generate an API Key to access to insure proper permissions are gathered prior to running the job.
+* Users with the API license added to their license will have the ability to generate an API Key to access to ensure proper permissions are gathered prior to running the job.
 * The Keys are associated to users who have permissions, roles and access to machines within Enterprise.
 * In the Tools menu click “Access API Key…”
+[[https://github.com/AccessDataOps/EnterpriseAPI/blob/master/Images/EnterpriseAPI_Key.jpg]]
 * This will launch a dialogue where users will be listed, you can generate an API key. This will not be displayed again, if you lose it, delete and generate a new one.
+[[https://github.com/AccessDataOps/EnterpriseAPI/blob/master/Images/EnterpriseAPI_Key2.jpg]]
  
 
 ## API Package

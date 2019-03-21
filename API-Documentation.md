@@ -55,7 +55,7 @@ Prerequisites
 
 
 Clicking on one of the calls will reveal the options and examples for that call. I clicked CreateCase below and you will see all the options available for the createcase call. Not all are required for the case to be created.
-
+[[https://github.com/AccessDataOps/EnterpriseAPI/blob/master/Images/CreateCase_Swagger.png]]
  
 
 Python Example:

@@ -5,7 +5,7 @@ This is for Version 2 of the Rest API in Quin-C Service for the April 2019 relea
 This API is mature and has been used to serve up the Websites of Quin-C and our Legacy product lines. This effort is exposing internal calls that allow users to make some of the same calls to our application that the web products do.
 
 ## License
-You need a sublicense for Quin-C on your Enterprise License, this is similar to the way Belkasoft is licensed. The API access is not free with an Enterprise license and will need to be purchased and added to the user’s license.
+You need a sub-license for "Quin-C API" on your Enterprise License, this is similar to the way Belkasoft is licensed. The API access is not free with an Enterprise license and will need to be purchased and added to the user’s license.
 Prerequisites
 
 ### What you need:

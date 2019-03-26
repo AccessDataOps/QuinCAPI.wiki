@@ -81,8 +81,10 @@ Visit our EnterpriseAPI git repository for the latest Python code: https://githu
 * Users with the API license added to their license will have the ability to generate an API Key to access to ensure proper permissions are gathered prior to running the job.
 * The Keys are associated to users who have permissions, roles and access to machines within Enterprise.
 * In the Tools menu click “Access API Key…”
+
 [[https://github.com/AccessDataOps/EnterpriseAPI/blob/master/Images/EnterpriseAPI_Key.jpg]]
 * This will launch a dialogue where users will be listed, you can generate an API key. This will not be displayed again, if you lose it, delete and generate a new one.
+
 [[https://github.com/AccessDataOps/EnterpriseAPI/blob/master/Images/EnterpriseAPI_Key2.jpg]]
  
 
